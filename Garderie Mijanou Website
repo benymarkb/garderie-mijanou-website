@@ -1,0 +1,4286 @@
+{
+  "version": "2.7",
+  "children": [
+    {
+      "type": "frame",
+      "id": "RH618",
+      "x": 0,
+      "y": 0,
+      "name": "Garderie Mijanou - Website",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "uVYg3",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#FFFFFFEE",
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "9Hz4N",
+              "name": "Logo",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Fu65S",
+                  "name": "logoIcon",
+                  "width": 44,
+                  "height": 44,
+                  "fill": "$accent-coral",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "CfY5m",
+                      "name": "sunIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "sun",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bwn6l",
+                  "name": "logoText",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tWVHZ",
+                      "name": "logoName",
+                      "fill": "$text-primary",
+                      "content": "Garderie Mijanou",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nCcRD",
+                      "name": "logoSub",
+                      "fill": "$text-tertiary",
+                      "content": "Garderie educative",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BvSDX",
+              "name": "Nav Links",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kBgCV",
+                  "name": "navAccueil",
+                  "fill": "$accent-coral",
+                  "content": "Accueil",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "9bliv",
+                  "name": "navAbout",
+                  "fill": "$text-secondary",
+                  "content": "A propos",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "ujBUC",
+                  "name": "navProg",
+                  "fill": "$text-secondary",
+                  "content": "Programmes",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "jrs1s",
+                  "fill": "#5a5a5aff",
+                  "content": "Temoignages",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "oTZ6d",
+                  "name": "navContact",
+                  "fill": "$text-secondary",
+                  "content": "Contact",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "EgW4m",
+                  "enabled": false,
+                  "flipY": true,
+                  "clip": true,
+                  "width": 87,
+                  "height": 12,
+                  "fill": "#FFFFFF",
+                  "layout": "none"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W6lFM",
+              "name": "Nav Actions",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "1gC9o",
+                  "name": "langToggle",
+                  "fill": "$text-tertiary",
+                  "content": "EN | FR",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "lHjYb",
+                  "name": "ctaBtn",
+                  "fill": "$accent-coral",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "sOigE",
+                      "name": "ctaBtnIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "phone",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wVOCc",
+                      "name": "ctaBtnText",
+                      "fill": "$text-white",
+                      "content": "Nous joindre",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ICMbX",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 640,
+          "gap": 60,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DsqfS",
+              "name": "Hero Text",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nkYWT",
+                  "name": "heroBadge",
+                  "fill": "$bg-mint",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "37yV7",
+                      "name": "heroBadgeIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "heart",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-mint"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NtYn4",
+                      "name": "heroBadgeText",
+                      "fill": "$accent-mint",
+                      "content": "Garderie privee a Laval depuis 2005",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "SHcKZ",
+                  "name": "heroTitle",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Un lieu d'apprentissage chaleureux pour votre enfant",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 52,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "Cqcel",
+                  "name": "heroSub",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "La Garderie educative Mijanou offre un environnement securitaire et stimulant ou chaque enfant s'epanouit a travers le jeu, la decouverte et la creativite. 55 places disponibles pour les enfants de 0 a 5 ans.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "DM Sans",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "8hYHb",
+                  "name": "heroBtns",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bNe66",
+                      "name": "heroBtn1",
+                      "fill": "$accent-coral",
+                      "cornerRadius": 28,
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "TXFnB",
+                          "name": "heroBtn1Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "calendar",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qd3Po",
+                          "name": "heroBtn1Text",
+                          "fill": "$text-white",
+                          "content": "Planifier une visite",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gYUgc",
+                      "name": "heroBtn2",
+                      "fill": "transparent",
+                      "cornerRadius": 28,
+                      "stroke": {
+                        "thickness": 2,
+                        "fill": "$accent-coral"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "KMgFl",
+                          "name": "heroBtn2Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "file-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-coral"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xiUcz",
+                          "name": "heroBtn2Text",
+                          "fill": "$accent-coral",
+                          "content": "Inscription",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GMh5v",
+              "name": "Hero Image",
+              "metadata": {
+                "type": "unsplash",
+                "username": "gautamarora1991",
+                "link": "https://unsplash.com/@gautamarora1991",
+                "author": "Gautam Arora"
+              },
+              "width": 560,
+              "height": 480,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1564429097439-e400382dc893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 24,
+              "layout": "none"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "7Kbbl",
+          "name": "Info Cards",
+          "width": "fill_container",
+          "gap": 24,
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "5NQBO",
+              "name": "card1",
+              "width": "fill_container",
+              "fill": "$bg-peach",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ENL5m",
+                  "name": "card1IconWrap",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$accent-coral",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "kypZG",
+                      "name": "card1Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "users",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "FGC2E",
+                  "name": "card1Num",
+                  "fill": "$text-primary",
+                  "content": "55",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 40,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "h8oyG",
+                  "name": "card1Label",
+                  "fill": "$text-secondary",
+                  "content": "Places disponibles",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "WkQpE",
+                  "name": "card1Desc",
+                  "fill": "$text-tertiary",
+                  "content": "5 poupons + 50 enfants",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BgHVd",
+              "name": "card2",
+              "width": "fill_container",
+              "fill": "$bg-mint",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pan6x",
+                  "name": "card2IconWrap",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$accent-mint",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "MG3Fz",
+                      "name": "card2Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "baby",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "66VbJ",
+                  "name": "card2Num",
+                  "fill": "$text-primary",
+                  "content": "0-5 ans",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 40,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "hKKV0",
+                  "name": "card2Label",
+                  "fill": "$text-secondary",
+                  "content": "Groupes d'age",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Rnve2",
+                  "name": "card2Desc",
+                  "fill": "$text-tertiary",
+                  "content": "Poupons et prescolaire",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KbwdN",
+              "name": "card3",
+              "width": "fill_container",
+              "fill": "$bg-sky",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LnVXc",
+                  "name": "card3IconWrap",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$accent-sky",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "4Mgts",
+                      "name": "card3Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "clock-3",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "aGZBx",
+                  "name": "card3Num",
+                  "fill": "$text-primary",
+                  "content": "7h-18h",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 40,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "O2zi0",
+                  "name": "card3Label",
+                  "fill": "$text-secondary",
+                  "content": "Heures d'ouverture",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "grOcq",
+                  "name": "card3Desc",
+                  "fill": "$text-tertiary",
+                  "content": "Lundi au vendredi",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nn43e",
+              "name": "card4",
+              "width": "fill_container",
+              "fill": "$bg-lavender",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tx9fp",
+                  "name": "card4IconWrap",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$accent-lavender",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "V8qgm",
+                      "name": "card4Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "book-open",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-white"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "CJvcr",
+                  "name": "card4Num",
+                  "fill": "$text-primary",
+                  "content": "100%",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 40,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "IUXgi",
+                  "name": "card4Label",
+                  "fill": "$text-secondary",
+                  "content": "Educatif",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "3euAL",
+                  "name": "card4Desc",
+                  "fill": "$text-tertiary",
+                  "content": "Programme pedagogique complet",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FWqhM",
+          "name": "About Section",
+          "width": "fill_container",
+          "gap": 60,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "UJUOz",
+              "name": "About Image",
+              "metadata": {
+                "type": "unsplash",
+                "username": "sunshinestudio82",
+                "link": "https://unsplash.com/@sunshinestudio82",
+                "author": "steven maarten william V"
+              },
+              "width": 520,
+              "height": 440,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1717931699152-fbab890f5428?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA3NDV8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 24,
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "jZDmY",
+              "name": "About Content",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ACTMT",
+                  "name": "aboutLabel",
+                  "fill": "$bg-peach",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "5cyLM",
+                      "name": "aboutLabelIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "sparkles",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-warm"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QO4JW",
+                      "name": "aboutLabelText",
+                      "fill": "$accent-warm",
+                      "content": "A propos de nous",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Wpyug",
+                  "name": "aboutTitle",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Notre mission : Epanouir chaque enfant",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Z0Ps6",
+                  "name": "aboutDesc",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Depuis notre fondation, la Garderie educative Mijanou s'engage a offrir un milieu de vie stimulant, securitaire et bienveillant. Notre approche pedagogique place l'enfant au coeur de son apprentissage.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "DM Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZADnO",
+                  "name": "aboutValues",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ULP8j",
+                      "name": "val1",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MHlxL",
+                          "name": "val1Dot",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$bg-mint",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "RDpPX",
+                              "name": "val1Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-mint"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "DBGBe",
+                          "name": "val1Txt",
+                          "fill": "$text-primary",
+                          "content": "Bienveillance et respect de chaque enfant",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2X2es",
+                      "name": "val2",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DjRNP",
+                          "name": "val2Dot",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$bg-sky",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "OBXag",
+                              "name": "val2Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "brain",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-sky"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "OuT3U",
+                          "name": "val2Txt",
+                          "fill": "$text-primary",
+                          "content": "Developpement global par le jeu educatif",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EfJTT",
+                      "name": "val3",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pw47T",
+                          "name": "val3Dot",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$bg-lavender",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "8QqIx",
+                              "name": "val3Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "shield",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-lavender"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ipazc",
+                          "name": "val3Txt",
+                          "fill": "$text-primary",
+                          "content": "Environnement securitaire et stimulant",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VaB6L",
+          "name": "Programs Section",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "QVK86",
+              "name": "progHeader",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Wbi45",
+                  "name": "progBadge",
+                  "fill": "$bg-sky",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "Xl9ue",
+                      "name": "progBadgeIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "graduation-cap",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-sky"
+                    },
+                    {
+                      "type": "text",
+                      "id": "8IwD6",
+                      "name": "progBadgeText",
+                      "fill": "$accent-sky",
+                      "content": "Nos programmes",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "34yNx",
+                  "name": "progTitle",
+                  "fill": "$text-primary",
+                  "content": "Des programmes adaptes a chaque age",
+                  "textAlign": "center",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "ijU2O",
+                  "name": "progSubtitle",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Chaque programme est concu pour repondre aux besoins specifiques de developpement de votre enfant",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Xas3C",
+              "name": "progCards",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bXW5O",
+                  "name": "prog1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vLqJv",
+                      "name": "prog1Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "vbcreative",
+                        "link": "https://unsplash.com/@vbcreative",
+                        "author": "Vanessa Bucceri"
+                      },
+                      "width": "fill_container",
+                      "height": 260,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1555448049-67b919120e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA3NzF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": [
+                        24,
+                        24,
+                        0,
+                        0
+                      ],
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TnrvU",
+                      "name": "prog1Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 28,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NKLKs",
+                          "name": "prog1Tag",
+                          "fill": "$bg-peach",
+                          "cornerRadius": 16,
+                          "padding": [
+                            6,
+                            14
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TxAIW",
+                              "name": "prog1TagText",
+                              "fill": "$accent-warm",
+                              "content": "0-18 mois",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qrqma",
+                          "name": "prog1Title",
+                          "fill": "$text-primary",
+                          "content": "Programme Poupons",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yQSQw",
+                          "name": "prog1Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Un environnement doux et securisant pour les tout-petits. Stimulation sensorielle, eveil musical, motricite fine et routines rassurantes. 5 places disponibles.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jkz7k",
+                          "name": "prog1Features",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ECUZ9",
+                              "name": "f1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "KyxTO",
+                                  "name": "f1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "skTZi",
+                                  "name": "f1t",
+                                  "fill": "$text-secondary",
+                                  "content": "Stimulation sensorielle",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SYO84",
+                              "name": "f2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "Djrzf",
+                                  "name": "f2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JQWw5",
+                                  "name": "f2t",
+                                  "fill": "$text-secondary",
+                                  "content": "Eveil musical et motricite",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "8Iz6B",
+                              "name": "f3",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "8wtnC",
+                                  "name": "f3i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "trRUK",
+                                  "name": "f3t",
+                                  "fill": "$text-secondary",
+                                  "content": "Ratio educatrice/enfant optimal",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1IESQ",
+                  "name": "prog2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4ujvj",
+                      "name": "prog2Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "alexliao",
+                        "link": "https://unsplash.com/@alexliao",
+                        "author": "Liao Je Wei"
+                      },
+                      "width": "fill_container",
+                      "height": 260,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1593953443285-bf7335acbca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA3ODV8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": [
+                        24,
+                        24,
+                        0,
+                        0
+                      ],
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e28HM",
+                      "name": "prog2Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 28,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VA1Pt",
+                          "name": "prog2Tag",
+                          "fill": "$bg-mint",
+                          "cornerRadius": 16,
+                          "padding": [
+                            6,
+                            14
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YyGW6",
+                              "name": "prog2TagText",
+                              "fill": "$accent-mint",
+                              "content": "18 mois - 5 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wqxxx",
+                          "name": "prog2Title",
+                          "fill": "$text-primary",
+                          "content": "Programme Prescolaire",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "H2lQi",
+                          "name": "prog2Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Activites pedagogiques stimulantes pour preparer votre enfant a l'ecole. Arts, sciences, langage, socialisation et developpement de l'autonomie. 50 places.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "44wYs",
+                          "name": "prog2Feats",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "SSniL",
+                              "name": "pf1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "xOGI0",
+                                  "name": "pf1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "4X7sB",
+                                  "name": "pf1t",
+                                  "fill": "$text-secondary",
+                                  "content": "Arts plastiques et creativite",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ot9I9",
+                              "name": "pf2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "hFaf9",
+                                  "name": "pf2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yLWJA",
+                                  "name": "pf2t",
+                                  "fill": "$text-secondary",
+                                  "content": "Pre-lecture et pre-ecriture",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TbUNw",
+                              "name": "pf3",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "jDQ25",
+                                  "name": "pf3i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "circle-check",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$accent-mint"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "jTS4M",
+                                  "name": "pf3t",
+                                  "fill": "$text-secondary",
+                                  "content": "Preparation a la maternelle",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QuHhK",
+          "name": "Daily Schedule",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "HmRUG",
+              "name": "dailyHeader",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zkeZZ",
+                  "name": "dailyBadge",
+                  "fill": "$bg-lavender",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "nPjn4",
+                      "name": "dailyBadgeIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "calendar-days",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-lavender"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4gR49",
+                      "name": "dailyBadgeText",
+                      "fill": "$accent-lavender",
+                      "content": "Journee type",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "N520o",
+                  "name": "dailyTitle",
+                  "fill": "$text-primary",
+                  "content": "Une journee bien remplie",
+                  "textAlign": "center",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8x4Vy",
+              "name": "dailyGrid",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YfD0G",
+                  "name": "t1",
+                  "width": "fill_container",
+                  "fill": "$bg-peach",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8nAzp",
+                      "name": "t1time",
+                      "fill": "$accent-warm",
+                      "content": "7h00 - 9h00",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lcXvI",
+                      "name": "t1title",
+                      "fill": "$text-primary",
+                      "content": "Accueil et jeu libre",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bgFUp",
+                      "name": "t1desc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Accueil chaleureux des enfants et periode de jeu libre",
+                      "lineHeight": 1.5,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RtKfK",
+                  "name": "t2",
+                  "width": "fill_container",
+                  "fill": "$bg-mint",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cQmyc",
+                      "name": "t2time",
+                      "fill": "$accent-mint",
+                      "content": "9h00 - 11h30",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qZ2C0",
+                      "name": "t2title",
+                      "fill": "$text-primary",
+                      "content": "Activites educatives",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VCQeW",
+                      "name": "t2desc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Ateliers creatifs, sciences, langage et motricite",
+                      "lineHeight": 1.5,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GGp3D",
+                  "name": "t3",
+                  "width": "fill_container",
+                  "fill": "$bg-sky",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OhBWk",
+                      "name": "t3time",
+                      "fill": "$accent-sky",
+                      "content": "11h30 - 13h00",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vbIFa",
+                      "name": "t3title",
+                      "fill": "$text-primary",
+                      "content": "Repas et repos",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Uab5U",
+                      "name": "t3desc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dejeuner nutritif et periode de sieste ou relaxation",
+                      "lineHeight": 1.5,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i3qlQ",
+                  "name": "t4",
+                  "width": "fill_container",
+                  "fill": "$bg-lavender",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lF1Ut",
+                      "name": "t4time",
+                      "fill": "$accent-lavender",
+                      "content": "13h00 - 18h00",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EdUR1",
+                      "name": "t4title",
+                      "fill": "$text-primary",
+                      "content": "Jeux et depart",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "otSjZ",
+                      "name": "t4desc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Activites en plein air, collation et depart progressif",
+                      "lineHeight": 1.5,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "8eBO4",
+          "name": "Facilities Section",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ccQbN",
+              "name": "facHeader",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SMw0r",
+                  "name": "facBadge",
+                  "fill": "$bg-mint",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "PmyXh",
+                      "name": "facBadgeIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "house",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-mint"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uAfT6",
+                      "name": "facBadgeText",
+                      "fill": "$accent-mint",
+                      "content": "Nos installations",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "5neVD",
+                  "name": "facTitle",
+                  "fill": "$text-primary",
+                  "content": "Des espaces concus pour l'epanouissement",
+                  "textAlign": "center",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "as6hd",
+                  "name": "facSubtitle",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Des locaux lumineux, securitaires et equipes pour favoriser l'apprentissage et le jeu",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C8wDt",
+              "name": "facGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KZqrs",
+                  "name": "facRow1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IylJz",
+                      "name": "fac1",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "gautamarora1991",
+                        "link": "https://unsplash.com/@gautamarora1991",
+                        "author": "Gautam Arora"
+                      },
+                      "width": "fill_container",
+                      "height": 300,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1567746455504-cb3213f8f5b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA4Njh8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WnrN9",
+                          "x": 0,
+                          "y": 240,
+                          "name": "fac1Overlay",
+                          "width": 300,
+                          "height": 60,
+                          "fill": "#000000AA",
+                          "cornerRadius": [
+                            0,
+                            16,
+                            0,
+                            20
+                          ],
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "W3vh6",
+                              "name": "fac1Label",
+                              "fill": "$text-white",
+                              "content": "Salles d'activites",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pQ9WW",
+                      "name": "fac2",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jcanty123",
+                        "link": "https://unsplash.com/@jcanty123",
+                        "author": "Jan Canty"
+                      },
+                      "width": "fill_container",
+                      "height": 300,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1721848741969-9b1b5549e11a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA4Njl8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wyiMS",
+                          "x": 0,
+                          "y": 240,
+                          "name": "fac2Overlay",
+                          "width": 300,
+                          "height": 60,
+                          "fill": "#000000AA",
+                          "cornerRadius": [
+                            0,
+                            16,
+                            0,
+                            20
+                          ],
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ESGSA",
+                              "name": "fac2Label",
+                              "fill": "$text-white",
+                              "content": "Cour exterieure",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4juII",
+                  "name": "facRow2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NaEuD",
+                      "name": "fac3",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jimmy_conover",
+                        "link": "https://unsplash.com/@jimmy_conover",
+                        "author": "Jimmy Conover"
+                      },
+                      "width": "fill_container",
+                      "height": 300,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1587150759783-3e7ba24b8dde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA4NzF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "juQDK",
+                          "x": 0,
+                          "y": 240,
+                          "name": "fac3Overlay",
+                          "width": 300,
+                          "height": 60,
+                          "fill": "#000000AA",
+                          "cornerRadius": [
+                            0,
+                            16,
+                            0,
+                            20
+                          ],
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UbS1D",
+                              "name": "fac3Label",
+                              "fill": "$text-white",
+                              "content": "Salle des poupons",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AUzZz",
+                      "name": "fac4",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "abimiller",
+                        "link": "https://unsplash.com/@abimiller",
+                        "author": "Abigail Miller"
+                      },
+                      "width": "fill_container",
+                      "height": 300,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1532636653654-e243fbe850b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzA0MTA4NzN8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oWP1w",
+                          "x": 0,
+                          "y": 240,
+                          "name": "fac4Overlay",
+                          "width": 300,
+                          "height": 60,
+                          "fill": "#000000AA",
+                          "cornerRadius": [
+                            0,
+                            16,
+                            0,
+                            20
+                          ],
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "77sug",
+                              "name": "fac4Label",
+                              "fill": "$text-white",
+                              "content": "Salle a manger",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4tg65",
+          "name": "Testimonials Section",
+          "width": 1441,
+          "height": 1089,
+          "fill": "$bg-card",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "7euD4",
+              "name": "testimonialHeader",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JrBrt",
+                  "name": "testimonialBadge",
+                  "fill": "$bg-peach",
+                  "cornerRadius": 20,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "HzJTf",
+                      "name": "badgeIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "heart",
+                      "iconFontFamily": "lucide",
+                      "fill": "$accent-coral"
+                    },
+                    {
+                      "type": "text",
+                      "id": "95t93",
+                      "name": "badgeText",
+                      "fill": "$accent-coral",
+                      "content": "Temoignages",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "KNaXF",
+                  "name": "testimonialTitle",
+                  "fill": "$text-primary",
+                  "content": "Ce que les parents disent de nous",
+                  "textAlign": "center",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "64kmn",
+                  "name": "testimonialSubtitle",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "La confiance des familles est notre plus grande fierte",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ESSs3",
+              "name": "testimonialGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "N93yh",
+                  "name": "testimonial1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KYjNT",
+                      "name": "stars1",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "AlZkv",
+                          "name": "s1a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "xUd7i",
+                          "name": "s1b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "7iYfC",
+                          "name": "s1c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "ZAnFK",
+                          "name": "s1d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "vOjez",
+                          "name": "s1e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tTL89",
+                      "name": "quote1",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "The Mijanou team took such great care of my son for 2 years. The owners and educators always made us feel comfortable, were always understanding, loving and caring. Not once did I feel stressed to leave my son behind because I knew he was in such great hands. I highly recommend this daycare!!",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xUka7",
+                      "name": "info1",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aRJBT",
+                          "name": "avatar1",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-peach",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "yQexi",
+                              "x": 0,
+                              "y": 0,
+                              "name": "avatarIcon1",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-warm"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Rrlfi",
+                          "name": "nameBlock1",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iUFbw",
+                              "name": "name1",
+                              "fill": "$text-primary",
+                              "content": "Alessandra Salvatore",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AzHQM",
+                              "name": "role1",
+                              "fill": "$text-tertiary",
+                              "content": "Maman d'un garçons, 2 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4C8JJ",
+                  "name": "testimonial2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fB6D5",
+                      "name": "stars2",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "xKqTj",
+                          "name": "s2a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "mGhnC",
+                          "name": "s2b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "EubAN",
+                          "name": "s2c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "3atQG",
+                          "name": "s2d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "dnrLf",
+                          "name": "s2e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "4jLll",
+                      "name": "quote2",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width-height",
+                      "width": 345,
+                      "height": 236,
+                      "content": "I highly recommend Mijanou Daycare. My son was there for couple of years and he loved it. The staff is amazing, the daycare was always spotless and always smelled clean when you walked in. They really took all the precautions needed to ensure the children's health! They were strict on sticking to the curriculum and served healthy meals and always had extra food for our hungry kids. Thank you Mijanou team!!",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TePtN",
+                      "name": "info2",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "2cyG6",
+                          "name": "avatar2",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-sky",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "z9qiA",
+                              "x": 12,
+                              "y": 12,
+                              "name": "avatarIcon2",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-sky"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BAcyW",
+                          "name": "nameBlock2",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "G1hlh",
+                              "name": "name2",
+                              "fill": "$text-primary",
+                              "content": "Alex Tortis",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "myDR0",
+                              "name": "role2",
+                              "fill": "$text-tertiary",
+                              "content": "Papa d'un garçons, 4 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rZ1tY",
+                  "name": "testimonial3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Pszv6",
+                      "name": "stars3",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "BXKhd",
+                          "name": "s3a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "AdJCt",
+                          "name": "s3b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "ZX020",
+                          "name": "s3c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "x6dMp",
+                          "name": "s3d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "U7M8Z",
+                          "name": "s3e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "cIdYH",
+                      "name": "quote3",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "My son attended this daycare for 6 years. It was a second family for me and my son. The owners, Marlene and Maria, are truly dedicated and passionate. The educators are truly wonderful and extremely competent. They taught my son so much. I recommend Mijanou Daycare to all parents who want the peace of mind that their children will be safe and have fun while learning a lot. Thank you for being in our lives 🙏💖",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ubRJd",
+                      "name": "info3",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gwX99",
+                          "name": "avatar3",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-lavender",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "FfCwM",
+                              "x": 12,
+                              "y": 12,
+                              "name": "avatarIcon3",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-lavender"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "foOYR",
+                          "name": "nameBlock3",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wEFPx",
+                              "name": "name3",
+                              "fill": "$text-primary",
+                              "content": "Stéphanie Bourgeois",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "3mSql",
+                              "name": "role3",
+                              "fill": "$text-tertiary",
+                              "content": "Maman de Leo et Emma, 2 et 5 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nMEwc",
+              "name": "testimonialGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "u03j9",
+                  "name": "testimonial1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "juQjT",
+                      "name": "stars1",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "J7vAB",
+                          "name": "s1a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "hj9kU",
+                          "name": "s1b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "IkG7p",
+                          "name": "s1c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "1YiqJ",
+                          "name": "s1d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "Uo9Ri",
+                          "name": "s1e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "edvfy",
+                      "name": "quote1",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Both of my daughters attended this daycare and I have nothing but good things to say. The staff is simply wonderful and takes great care of the children. They are all passionate about their work and it shows. My daughters have grown greatly within this facility. I definitely recommend it to you :)",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n4NEd",
+                      "name": "info1",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wOiIY",
+                          "name": "avatar1",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-peach",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "jZGOQ",
+                              "x": 0,
+                              "y": 0,
+                              "name": "avatarIcon1",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-warm"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "llTi4",
+                          "name": "nameBlock1",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VaRjX",
+                              "name": "name1",
+                              "fill": "$text-primary",
+                              "content": "Jessica Rodgers",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eZ0MR",
+                              "name": "role1",
+                              "fill": "$text-tertiary",
+                              "content": "Maman de Camille, 3 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fbFlV",
+                  "name": "testimonial2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ttVUd",
+                      "name": "stars2",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "YFI9f",
+                          "name": "s2a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "mhvI6",
+                          "name": "s2b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "pXo0Q",
+                          "name": "s2c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "v757F",
+                          "name": "s2d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "jRUr4",
+                          "name": "s2e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "yVUgO",
+                      "name": "quote2",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Excellent management, very friendly with kids, high education in both French and English",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Q940j",
+                      "name": "info2",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mpuef",
+                          "name": "avatar2",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-sky",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "HLbE0",
+                              "x": 12,
+                              "y": 12,
+                              "name": "avatarIcon2",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-sky"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hTlsz",
+                          "name": "nameBlock2",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z7Dp4",
+                              "name": "name2",
+                              "fill": "$text-primary",
+                              "content": "Hind Abdel Massih",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IO4SS",
+                              "name": "role2",
+                              "fill": "$text-tertiary",
+                              "content": "Papa de Thomas, 4 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IYBGe",
+                  "name": "testimonial3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PqXrO",
+                      "name": "stars3",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "OhCGb",
+                          "name": "s3a",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "vJbSL",
+                          "name": "s3b",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "sdkqW",
+                          "name": "s3c",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "cm5VH",
+                          "name": "s3d",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "YKV0A",
+                          "name": "s3e",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-yellow"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "cNjur",
+                      "name": "quote3",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Yesterday was my kid's graduation party. He's been there for three years, and it was a great experience.\nThe owners and the teachers are very friendly and compassionate.\nThank you Mij Anou!",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M8Tl0",
+                      "name": "info3",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qhNBc",
+                          "name": "avatar3",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "$bg-lavender",
+                          "cornerRadius": 22,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "Qpbd0",
+                              "x": 12,
+                              "y": 12,
+                              "name": "avatarIcon3",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-lavender"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WPbgs",
+                          "name": "nameBlock3",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Lx4Ey",
+                              "name": "name3",
+                              "fill": "$text-primary",
+                              "content": "Anas Trabulsi",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qiUSH",
+                              "name": "role3",
+                              "fill": "$text-tertiary",
+                              "content": "Maman de Leo et Emma, 2 et 5 ans",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hnRjy",
+          "name": "Enrollment CTA",
+          "width": "fill_container",
+          "fill": "$accent-coral",
+          "gap": 60,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "2oaiu",
+              "name": "enrollLeft",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OdsTx",
+                  "name": "enrollTitle",
+                  "fill": "$text-white",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Inscrivez votre enfant des aujourd'hui",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 40,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "Ri3EK",
+                  "name": "enrollDesc",
+                  "fill": "#FFFFFFDD",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Les places sont limitees! Garderie privee non subventionnee. Les parents sont admissibles au credit d'impot du Quebec pour frais de garde d'enfants.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Ah9Rd",
+                  "name": "enrollBtns",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nYeqn",
+                      "name": "enrollBtn1",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 28,
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "pYsa4",
+                          "name": "enrollBtn1Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "file-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-coral"
+                        },
+                        {
+                          "type": "text",
+                          "id": "3Av9E",
+                          "name": "enrollBtn1Text",
+                          "fill": "$accent-coral",
+                          "content": "Formulaire d'inscription",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7M5fN",
+                      "name": "enrollBtn2",
+                      "fill": "transparent",
+                      "cornerRadius": 28,
+                      "stroke": {
+                        "thickness": 2,
+                        "fill": "#FFFFFF"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "oTSMw",
+                          "name": "enrollBtn2Icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "phone",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DYKVE",
+                          "name": "enrollBtn2Text",
+                          "fill": "$text-white",
+                          "content": "(450) 963-7190",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "niHQC",
+          "name": "Contact Section",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "gap": 60,
+          "padding": 80,
+          "children": [
+            {
+              "type": "frame",
+              "id": "LlknZ",
+              "name": "contactLeft",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zk5DU",
+                  "name": "contactHeader",
+                  "width": 489,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vzliV",
+                      "name": "contactBadge",
+                      "fill": "$bg-sky",
+                      "cornerRadius": 20,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "SSh33",
+                          "name": "contactBadgeIcon",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "map-pin",
+                          "iconFontFamily": "lucide",
+                          "fill": "$accent-sky"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k9Ax9",
+                          "name": "contactBadgeText",
+                          "fill": "$accent-sky",
+                          "content": "Nous joindre",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dBIve",
+                      "name": "contactTitle",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Venez nous rencontrer",
+                      "lineHeight": 1.15,
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "7YFLB",
+                      "name": "contactDesc",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "N'hesitez pas a nous contacter pour toute question ou pour planifier une visite de notre garderie.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tIjNZ",
+                  "name": "contactInfo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JXDjC",
+                      "name": "ci1",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ONBDv",
+                          "name": "ci1Icon",
+                          "width": 48,
+                          "height": 48,
+                          "fill": "$bg-peach",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "Y45fu",
+                              "name": "ci1IconInner",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "map-pin",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-warm"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A8KCN",
+                          "name": "ci1Info",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XhtYe",
+                              "name": "ci1Label",
+                              "fill": "$text-tertiary",
+                              "content": "Adresse",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IYTqy",
+                              "name": "ci1Value",
+                              "fill": "$text-primary",
+                              "content": "3790 boul. Dagenais Ouest, Laval, QC",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iu4Yi",
+                      "name": "ci2",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "I8R70",
+                          "name": "ci2Icon",
+                          "width": 48,
+                          "height": 48,
+                          "fill": "$bg-mint",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "Anu19",
+                              "name": "ci2IconInner",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-mint"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c0sYv",
+                          "name": "ci2Info",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "6XZ8d",
+                              "name": "ci2Label",
+                              "fill": "$text-tertiary",
+                              "content": "Telephone",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HRK94",
+                              "name": "ci2Value",
+                              "fill": "$text-primary",
+                              "content": "(450) 963-7190",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CYoFw",
+                      "name": "ci3",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "q3RS3",
+                          "name": "ci3Icon",
+                          "width": 48,
+                          "height": 48,
+                          "fill": "$bg-sky",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "hwYej",
+                              "name": "ci3IconInner",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-sky"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iQFeu",
+                          "name": "ci3Info",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jlTvZ",
+                              "name": "ci3Label",
+                              "fill": "$text-tertiary",
+                              "content": "Courriel",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "b3XJb",
+                              "name": "ci3Value",
+                              "fill": "$text-primary",
+                              "content": "garderie.mijanou@gmail.com",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EII3C",
+                      "name": "ci4",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tQ4M2",
+                          "name": "ci4Icon",
+                          "width": 48,
+                          "height": 48,
+                          "fill": "$bg-lavender",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "xjY87",
+                              "name": "ci4IconInner",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "calendar-days",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-lavender"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kAFEr",
+                          "name": "ci4Info",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SZzUe",
+                              "name": "ci4Label",
+                              "fill": "$text-tertiary",
+                              "content": "Heures",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "2RjCU",
+                              "name": "ci4Value",
+                              "fill": "$text-primary",
+                              "content": "Lundi au vendredi, 7h00 - 18h00",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U8eaV",
+              "name": "contactRight",
+              "width": 520,
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HJ4Lj",
+                  "name": "contactForm",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S5xic",
+                      "name": "formTitle",
+                      "fill": "$text-primary",
+                      "content": "Envoyez-nous un message",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wAhdy",
+                      "name": "formRow1",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rAjXI",
+                          "name": "input1",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eot4W",
+                              "name": "input1Label",
+                              "fill": "$text-secondary",
+                              "content": "Prenom",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bUXn9",
+                              "name": "input1Field",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$bg-page",
+                              "cornerRadius": 12,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "$border-subtle"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "6R24C",
+                                  "name": "input1Placeholder",
+                                  "fill": "$text-tertiary",
+                                  "content": "Votre prenom",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "guemK",
+                          "name": "input2",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "6Xr7L",
+                              "name": "input2Label",
+                              "fill": "$text-secondary",
+                              "content": "Nom",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "o4DtN",
+                              "name": "input2Field",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$bg-page",
+                              "cornerRadius": 12,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "$border-subtle"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FL1XR",
+                                  "name": "input2Placeholder",
+                                  "fill": "$text-tertiary",
+                                  "content": "Votre nom",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9Glfe",
+                      "name": "input3",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bHc5S",
+                          "name": "input3Label",
+                          "fill": "$text-secondary",
+                          "content": "Courriel",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wVSda",
+                          "name": "input3Field",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "$bg-page",
+                          "cornerRadius": 12,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border-subtle"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TWQf8",
+                              "name": "input3Placeholder",
+                              "fill": "$text-tertiary",
+                              "content": "votre@courriel.com",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fyJSm",
+                      "name": "input4",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Kdgm6",
+                          "name": "input4Label",
+                          "fill": "$text-secondary",
+                          "content": "Message",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GOxVg",
+                          "name": "input4Field",
+                          "width": "fill_container",
+                          "height": 100,
+                          "fill": "$bg-page",
+                          "cornerRadius": 12,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border-subtle"
+                          },
+                          "layout": "vertical",
+                          "padding": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "46CFQ",
+                              "name": "input4Placeholder",
+                              "fill": "$text-tertiary",
+                              "content": "Votre message...",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "67t7O",
+                      "name": "formBtn",
+                      "width": "fill_container",
+                      "fill": "$accent-coral",
+                      "cornerRadius": 24,
+                      "gap": 8,
+                      "padding": [
+                        14,
+                        28
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "2A1Pz",
+                          "name": "formBtnIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "send",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ur403",
+                          "name": "formBtnText",
+                          "fill": "$text-white",
+                          "content": "Envoyer",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Fewf9",
+                  "name": "mapPlaceholder",
+                  "width": "fill_container",
+                  "height": 200,
+                  "fill": "#E8E8E8",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "MsSXU",
+                      "name": "mapIcon",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "map",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-tertiary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "N51sO",
+                      "name": "mapText",
+                      "fill": "$text-tertiary",
+                      "content": "Google Maps - 3790 boul. Dagenais Ouest, Laval",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cBdGr",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "$footer-bg",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80,
+            32,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "4W50X",
+              "name": "footerTop",
+              "width": "fill_container",
+              "gap": 60,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QEjgM",
+                  "name": "footerBrand",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QfokA",
+                      "name": "footerLogo",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bSSLR",
+                          "name": "footerLogoIcon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "$accent-coral",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "WG3n1",
+                              "name": "footerLogoSun",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "sun",
+                              "iconFontFamily": "lucide",
+                              "fill": "$text-white"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "iPZmn",
+                          "name": "footerLogoName",
+                          "fill": "$text-white",
+                          "content": "Garderie Mijanou",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "eOsNV",
+                      "name": "footerDesc",
+                      "fill": "#FFFFFFAA",
+                      "textGrowth": "fixed-width",
+                      "width": 340,
+                      "content": "Garderie educative privee a Laval. Un environnement chaleureux et stimulant pour le developpement de votre enfant.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VRBmM",
+                      "name": "footerSocial",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z4veR",
+                          "name": "socialFb",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#FFFFFF15",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "GgG6B",
+                              "name": "socialFbIcon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "facebook",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFFCC"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P79l6",
+                          "name": "socialIg",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#FFFFFF15",
+                          "cornerRadius": 10,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "rHNIs",
+                              "name": "socialIgIcon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "instagram",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFFCC"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M4T60",
+                  "name": "footerCol1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PhQRz",
+                      "name": "fc1Title",
+                      "fill": "$text-white",
+                      "content": "Navigation",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DA5Jg",
+                      "name": "fc1Links",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8Qeo4",
+                          "name": "fc1L1",
+                          "fill": "#FFFFFFAA",
+                          "content": "Accueil",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WMFRC",
+                          "name": "fc1L2",
+                          "fill": "#FFFFFFAA",
+                          "content": "A propos",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ywQtf",
+                          "name": "fc1L3",
+                          "fill": "#FFFFFFAA",
+                          "content": "Programmes",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Acvl3",
+                          "name": "fc1L4",
+                          "fill": "#FFFFFFAA",
+                          "content": "Installations",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kHCmS",
+                          "name": "fc1L5",
+                          "fill": "#FFFFFFAA",
+                          "content": "Contact",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "a9sQ1",
+                  "name": "footerCol2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JMD1w",
+                      "name": "fc2Title",
+                      "fill": "$text-white",
+                      "content": "Parents",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BzE0E",
+                      "name": "fc2Links",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rEuq8",
+                          "name": "fc2L1",
+                          "fill": "#FFFFFFAA",
+                          "content": "Guide des parents",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "x6BlB",
+                          "name": "fc2L2",
+                          "fill": "#FFFFFFAA",
+                          "content": "Quoi apporter",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zku2p",
+                          "name": "fc2L3",
+                          "fill": "#FFFFFFAA",
+                          "content": "Formulaires",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Uij8q",
+                          "name": "fc2L4",
+                          "fill": "#FFFFFFAA",
+                          "content": "FAQ",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WhPmw",
+                  "name": "footerCol3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "osnCy",
+                      "name": "fc3Title",
+                      "fill": "$text-white",
+                      "content": "Contact",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TpvYg",
+                      "name": "fc3Links",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nxByb",
+                          "name": "fc3L1",
+                          "fill": "#FFFFFFAA",
+                          "content": "(450) 963-7190",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zMuyv",
+                          "name": "fc3L2",
+                          "fill": "#FFFFFFAA",
+                          "content": "garderie.mijanou@gmail.com",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dHOfk",
+                          "name": "fc3L3",
+                          "fill": "#FFFFFFAA",
+                          "content": "3790 boul. Dagenais Ouest",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8sfB3",
+                          "name": "fc3L4",
+                          "fill": "#FFFFFFAA",
+                          "content": "Laval, Quebec",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A2vBb",
+              "name": "footerDivider",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "#FFFFFF15"
+            },
+            {
+              "type": "frame",
+              "id": "gZvlO",
+              "name": "footerBottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Yprd3",
+                  "name": "footerCopy",
+                  "fill": "#FFFFFF66",
+                  "content": "2025 Garderie educative Mijanou Inc. Tous droits reserves.",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "jtfvN",
+                  "name": "footerLegal",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "u3DjZ",
+                      "name": "fl1",
+                      "fill": "#FFFFFF66",
+                      "content": "Politique de confidentialite",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xYFGq",
+                      "name": "fl2",
+                      "fill": "#FFFFFF66",
+                      "content": "Conditions d'utilisation",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent-coral": {
+      "type": "color",
+      "value": "#FF6B6B"
+    },
+    "accent-lavender": {
+      "type": "color",
+      "value": "#9C6ADE"
+    },
+    "accent-mint": {
+      "type": "color",
+      "value": "#4CAF50"
+    },
+    "accent-peach": {
+      "type": "color",
+      "value": "#FFB088"
+    },
+    "accent-sky": {
+      "type": "color",
+      "value": "#42A5F5"
+    },
+    "accent-warm": {
+      "type": "color",
+      "value": "#E8704A"
+    },
+    "accent-yellow": {
+      "type": "color",
+      "value": "#FFD54F"
+    },
+    "bg-card": {
+      "type": "color",
+      "value": "#FFF8F0"
+    },
+    "bg-card-alt": {
+      "type": "color",
+      "value": "#F0F7FF"
+    },
+    "bg-lavender": {
+      "type": "color",
+      "value": "#F3E8FF"
+    },
+    "bg-mint": {
+      "type": "color",
+      "value": "#E8F5E9"
+    },
+    "bg-page": {
+      "type": "color",
+      "value": "#FFFDF8"
+    },
+    "bg-peach": {
+      "type": "color",
+      "value": "#FFF0E6"
+    },
+    "bg-sky": {
+      "type": "color",
+      "value": "#E3F2FD"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#F0EBE3"
+    },
+    "footer-bg": {
+      "type": "color",
+      "value": "#2D2D2D"
+    },
+    "nav-bg": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#2D2D2D"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#5A5A5A"
+    },
+    "text-tertiary": {
+      "type": "color",
+      "value": "#8A8A8A"
+    },
+    "text-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  }
+}
